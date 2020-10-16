@@ -49,3 +49,5 @@ PHP
 sqlite
 
 :$ sudo apt-get intsall sqlite
+
+[Next chapter is setting up Minidlan](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-7-MiniDlna)
