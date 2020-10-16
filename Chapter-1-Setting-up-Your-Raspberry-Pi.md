@@ -42,4 +42,4 @@ I'll highly recomend changing the password on your Pi. But it's not necessary.
    c) Select 'Yes' and type in your new password twice.
    d) When done select 'Finish' by pressing Right twice.
    
-Now that our Pi is setup and ready to go, we'll now move to Chapter 2 to configure the Network.
+Now that our Pi is setup and ready to go, we'll now move to [Chapter 2 to configure the Network.]<https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-2-Setting-up-Network-and-SSH-Server>
