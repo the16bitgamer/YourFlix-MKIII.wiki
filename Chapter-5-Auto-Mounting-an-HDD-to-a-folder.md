@@ -26,3 +26,5 @@ UUID=**YOU UUID** **YOUR FILE LOCATION** **THE DRIVES FILE FORMATE** defaults,au
 Now that your folder is mounted we are good to go, reboot your Pi with
 
 :$ sudo reboot
+
+[Next Chapter is to enable Apache2 rewrite](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-6-Apache2-and-the-YourFlix-Web-Server)
