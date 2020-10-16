@@ -27,4 +27,4 @@ Now that the Pi is up to date lets download and install YourFlix
 
 4) FTP YourFlix Programs into Videos Folder and it should automagically add itself.
 
-    See chapter 4 to know how to make a YourFlix Program.
+    [See chapter 4 to know how to make a YourFlix Program.](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-4-Creating-a-YourFlix-Program)
