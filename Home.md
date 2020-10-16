@@ -12,6 +12,6 @@ I have taken time and wrote out an install Guide for how to install and configur
 
 > [Chapter 5 Auto-Mounting an HDD to a folder](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-5-Auto-Mounting-an-HDD-to-a-folder)
 
-> [Chapter 6 Apache2 and the YourFlix Web Server](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-6-Apache2-and-the-YourFlix-Web-Server]
+> [Chapter 6 Apache2 and the YourFlix Web Server](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-6-Apache2-and-the-YourFlix-Web-Server)
 
 > [Chapter 7 MiniDlna](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-7-MiniDlna)
