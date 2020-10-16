@@ -64,4 +64,4 @@ Next task is a simple one, enabling open SSH so we can transfer files to it remo
 
 Now that your Pi has been setup it will reset, and you should now be able to access your Pi Remotly with a terminal client like Putty, and send files to it remotly with a FTP Client, like FileZilla.
 
-Now we will move to Chapter 3 to actually install YourFlix
+[Now we will move to Chapter 3 to actually install YourFlix](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-3-Installing-YourFlix)
