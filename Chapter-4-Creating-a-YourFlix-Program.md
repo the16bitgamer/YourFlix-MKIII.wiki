@@ -61,4 +61,4 @@ There is a config file located in /etc/yourflix/yourflix.config which the progra
 
 The config also hosts the supported file types, and if you want YourFlix to support more video types, you can update it there.
 
-Next lets get the Website working by enabling the rewrite on Apache2
+[Next lets get the Website working by enabling the rewrite on Apache2](https://github.com/the16bitgamer/YourFlix-MKIII/wiki/Chapter-5-Auto-Mounting-an-HDD-to-a-folder)
